@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shodlik Burger - Shahrixondagi eng mazzali fast-food</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Golos Text', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            orange: '#ff6b00',
+                            yellow: '#ffcc00',
+                            dark: '#0f0f11',
+                            card: '#16161a'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-gray-100 font-sans antialiased">
+
+    <!-- Floating Mobile Delivery Button -->
+    <div class="fixed bottom-6 right-6 z-50 md:hidden">
+        <a href="tel:+998889993355" class="bg-brand-orange text-white p-4 rounded-full shadow-2xl flex items-center justify-center animate-bounce">
+            <i class="fas fa-motorcycle text-xl"></i>
+        </a>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="bg-brand-dark/90 backdrop-blur-md border-b border-gray-800 fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <div class="w-10 h-10 bg-brand-orange rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-brand-orange/30">
+                        S
+                    </div>
+                    <span class="font-extrabold text-xl md:text-2xl tracking-tight text-white">SHODLIK <span class="text-brand-orange">BURGER</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#menu" class="text-gray-300 hover:text-brand-orange font-semibold transition">Menyu</a>
+                    <a href="#delivery" class="text-gray-300 hover:text-brand-orange font-semibold transition">Yetkazib berish</a>
+                    <a href="#advantages" class="text-gray-300 hover:text-brand-orange font-semibold transition">Afzalliklarimiz</a>
+                    <a href="#contact" class="text-gray-300 hover:text-brand-orange font-semibold transition">Aloqa</a>
+                </div>
+                <div class="hidden sm:block">
+                    <a href="tel:+998889993355" class="bg-gradient-to-r from-brand-orange to-amber-500 text-white px-6 py-2.5 rounded-xl font-bold hover:opacity-90 transition shadow-lg shadow-brand-orange/20">
+                        <i class="fas fa-phone-alt mr-2"></i> (88) 999-33-55
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-20 overflow-hidden min-h-[85vh] flex items-center">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=1920&auto=format&fit=crop" class="w-full h-full object-cover opacity-20" alt="Burger Background">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/80 to-transparent"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 py-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="inline-flex items-center gap-2 bg-brand-orange/10 border border-brand-orange/30 text-brand-orange px-4 py-1.5 rounded-full text-sm font-bold mb-6">
+                    <i class="fas fa-fire"></i> Shahrixonda eng zo'ri!
+                </span>
+                <h1 class="text-4xl sm:text-6xl font-black text-white mb-6 leading-tight">
+                    Haqiqiy shodlik <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-brand-yellow">Mazali Burgerda!</span>
+                </h1>
+                <p class="text-gray-400 text-lg mb-8 max-w-lg">
+                    Issiqqina, shirali go'sht va yangi uzilgan sabzavotlardan tayyorlangan premium burgerlar. Bir marta tatib ko'ring va doimiy mijozimizga aylaning!
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#menu" class="bg-brand-orange hover:bg-orange-600 text-white px-8 py-4 rounded-xl font-bold text-lg transition shadow-lg shadow-brand-orange/30 flex items-center gap-2">
+                        <i class="fas fa-utensils"></i> Menyuni ko'rish
+                    </a>
+                    <a href="#delivery" class="bg-gray-800 hover:bg-gray-700 text-white px-8 py-4 rounded-xl font-bold text-lg transition border border-gray-700">
+                        Buyurtma berish
+                    </a>
+                </div>
+            </div>
+            <div class="hidden lg:flex justify-center relative">
+                <div class="w-[450px] h-[450px] bg-brand-orange/10 rounded-full absolute blur-3xl"></div>
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=600&auto=format&fit=crop" class="relative z-10 w-full max-w-[420px] object-contain drop-shadow-[0_20px_50px_rgba(255,107,0,0.3)] rounded-3xl" alt="Premium Burger">
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="advantages" class="py-16 bg-brand-card/50 border-y border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="flex items-start gap-4 p-6 bg-brand-card rounded-2xl border border-gray-800">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center text-brand-orange text-xl flex-shrink-0">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-white mb-1">100% Halol Go'sht</h3>
+                        <p class="text-sm text-gray-400">Biz faqat sertifikatlangan, yangi va ishonchli go'sht mahsulotlaridan foydalanamiz.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-6 bg-brand-card rounded-2xl border border-gray-800">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center text-brand-orange text-xl flex-shrink-0">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-white mb-1">Tezkor Yetkazib Berish</h3>
+                        <p class="text-sm text-gray-400">Shahrixon bo'ylab buyurtmangizni issiq va sifatli holatda tezda yetkazamiz.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-6 bg-brand-card rounded-2xl border border-gray-800">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center text-brand-orange text-xl flex-shrink-0">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-white mb-1">Hamyonbop Narxlar</h3>
+                        <p class="text-sm text-gray-400">Oliy sifatdagi fast-food taomlarini eng qulay va hamyonbop narxlarda taklif etamiz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section (Rich and Dense) -->
+    <section id="menu" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-black text-white mb-4">Bizning Mashhur Menyu</h2>
+                <p class="text-gray-400">Siz sevgan barcha fast-food taomlari eng sara masalliqlardan tayyorlanadi.</p>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Item 1 -->
+                <div class="bg-brand-card rounded-2xl border border-gray-800 overflow-hidden hover:border-brand-orange/50 transition duration-300 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" alt="Cheeseburger">
+                        <span class="absolute top-3 right-3 bg-brand-orange text-white text-xs font-bold px-2.5 py-1 rounded-md">Top</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-white mb-1">Shodlik CHiizburger</h3>
+                        <p class="text-xs text-gray-400 mb-4 line-clamp-2">Shirali mol go'shti, erigan pishloq, yangi bodring, maxsus sous.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-extrabold text-brand-orange">28,000 UZS</span>
+                            <a href="tel:+998889993355" class="text-sm bg-gray-800 hover:bg-brand-orange text-white px-3 py-1.5 rounded-lg font-semibold transition">Buyurtma</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-brand-card rounded-2xl border border-gray-800 overflow-hidden hover:border-brand-orange/50 transition duration-300 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" alt="Double Burger">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-white mb-1">Double Shodlik Burger</h3>
+                        <p class="text-xs text-gray-400 mb-4 line-clamp-2">Ikki barobar ko'p go'sht, ikki hissa pishloq, maxsus salat va sous.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-extrabold text-brand-orange">38,000 UZS</span>
+                            <a href="tel:+998889993355" class="text-sm bg-gray-800 hover:bg-brand-orange text-white px-3 py-1.5 rounded-lg font-semibold transition">Buyurtma</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-brand-card rounded-2xl border border-gray-800 overflow-hidden hover:border-brand-orange/50 transition duration-300 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1626700051175-6518c4793f4f?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" alt="Lavash">
+                        <span class="absolute top-3 right-3 bg-red-600 text-white text-xs font-bold px-2.5 py-1 rounded-md">Yangi</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-white mb-1">Mol go'shtli Lavash</h3>
+                        <p class="text-xs text-gray-400 mb-4 line-clamp-2">Yumshoq xamir ichida qovurilgan go'sht, chips, pomidor, bodring, sous.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-extrabold text-brand-orange">26,000 UZS</span>
+                            <a href="tel:+998889993355" class="text-sm bg-gray-800 hover:bg-brand-orange text-white px-3 py-1.5 rounded-lg font-semibold transition">Buyurtma</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-brand-card rounded-2xl border border-gray-800 overflow-hidden hover:border-brand-orange/50 transition duration-300 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" alt="Hot Dog">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-white mb-1">Qirollik Hot-Dog</h3>
+                        <p class="text-xs text-gray-400 mb-4 line-clamp-2">Sifatli sosiska, yangi salatlar, ketchub va tayyor mayonez uyg'unligi.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-extrabold text-brand-orange">16,000 UZS</span>
+                            <a href="tel:+998889993355" class="text-sm bg-gray-800 hover:bg-brand-orange text-white px-3 py-1.5 rounded-lg font-semibold transition">Buyurtma</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Promotional Section -->
+    <section id="delivery" class="py-16 bg-gradient-to-r from-brand-orange to-amber-600 text-white relative overflow-hidden">
+        <div class="absolute right-0 bottom-0 opacity-10 hidden lg:block">
+            <i class="fas fa-motorcycle text-[300px]"></i>
+        </div>
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl sm:text-5xl font-black mb-4">Uydan chiqishga xojat yo'q!</h2>
+            <p class="text-lg text-orange-100 mb-8 max-w-xl mx-auto">Shahrixon bo'ylab tezkor yetkazib berish xizmati. Qo'ng'iroq qiling, darhol tayyorlashni va yo'lga chiqishni boshlaymiz!</p>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a href="tel:+998889993355" class="w-full sm:w-auto bg-brand-dark text-white font-bold text-xl px-8 py-4 rounded-2xl shadow-xl hover:opacity-90 transition flex items-center justify-center gap-3">
+                    <i class="fas fa-phone-alt text-brand-orange"></i> (88) 999-33-55
+                </a>
+                <a href="tel:+998993253355" class="w-full sm:w-auto bg-brand-dark text-white font-bold text-xl px-8 py-4 rounded-2xl shadow-xl hover:opacity-90 transition flex items-center justify-center gap-3">
+                    <i class="fas fa-phone-alt text-brand-orange"></i> (99) 325-33-55
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="py-20 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brand-card rounded-3xl border border-gray-800 overflow-hidden flex flex-col lg:flex-row shadow-2xl">
+                
+                <!-- Info Grid -->
+                <div class="lg:w-1/2 p-8 sm:p-12 flex flex-col justify-center">
+                    <h2 class="text-3xl font-black text-white mb-4">Bizning Manzilimiz</h2>
+                    <p class="text-gray-400 mb-8">Shahrixon markazida sizni kutamiz. Tashrif buyuring yoki ijtimoiy tarmoqlarimiz orqali kuzatib boring.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-lg bg-gray-800 flex items-center justify-center text-brand-orange flex-shrink-0">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500">Manzil</p>
+                                <p class="text-base font-bold text-white">M3V7+Q6X, Shahrixon, Andijon viloyati</p>
+                            </div>
+                        </div>
+
+                        <a href="https://www.instagram.com/shodlikburger/?hl=en" target="_blank" class="flex items-start gap-4 group">
+                            <div class="w-11 h-11 rounded-lg bg-gray-800 flex items-center justify-center text-pink-500 flex-shrink-0 group-hover:bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 group-hover:text-white transition">
+                                <i class="fab fa-instagram text-lg"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500">Instagram sahifamiz</p>
+                                <p class="text-base font-bold text-white group-hover:text-brand-orange transition">@shodlikburger</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Map Action/Placeholder -->
+                <div class="lg:w-1/2 min-h-[350px] relative flex items-center justify-center bg-gray-900">
+                    <div class="absolute inset-0 bg-black/50 z-10 flex flex-col items-center justify-center p-6 text-center">
+                        <div class="w-14 h-14 bg-brand-orange text-white rounded-full flex items-center justify-center text-2xl mb-4 shadow-lg animate-pulse">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-4">Xaritadan aniq joylashuvni ko'ring</h4>
+                        <!-- Joylashuv koordinatasi uchun xarita linki -->
+                        <a href="https://google.com/maps/search/M3V7+Q6X,+Shahrixon" target="_blank" class="bg-brand-orange text-white px-6 py-3 rounded-xl font-bold hover:bg-orange-600 transition shadow-lg">
+                            Google Xaritada ochish
+                        </a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=800&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover opacity-40" alt="Map Grid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark py-8 border-t border-gray-900 text-center text-sm text-gray-500">
+        <p>&copy; 2026 Shodlik Burger Shahrixon. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+</html>
